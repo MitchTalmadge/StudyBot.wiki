@@ -4,6 +4,6 @@ Welcome to the StudyBot wiki! This is the one-stop source for all the informatio
 WIP
 
 # For Developers:
-Visit the [Dev Center](https://github.com/MitchTalmadge/StudyBot/wiki/Development) for information on the technologies of this bot, how to set up your development environment, and how to contribute.
+Visit the [Dev Portal](https://github.com/MitchTalmadge/StudyBot/wiki/Development) for information on the technologies of this bot, how to set up your development environment, and how to contribute.
 
 
