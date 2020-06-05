@@ -6,7 +6,7 @@ To begin developing this bot, you will need to follow these steps:
 4. Install dependencies.
 5. Start the bot.
 
-# Creating an Application
+## Creating an Application
 
 To create your StudyBot application, visit https://discord.com/developers/applications and click "New Application." Give it any name.
 
@@ -14,7 +14,7 @@ Next, access the "Bot" tab and copy the bot's Token. Save this for later.
 
 That's it for now!
 
-# Creating a Dev Guild
+## Creating a Dev Guild
 
 This bot is easiest to develop when you dedicate a private guild to it. 
 
@@ -28,14 +28,14 @@ You will need to obtain the guild's ID, so to do this, please follow these steps
 
 Once developer mode is enabled, you can right click on the guild icon in Discord and click "Copy ID". Save this ID for later.
 
-# Set up `config.json`
+## Set up `config.json`
 WIP
 
-# Install Dependencies
+## Install Dependencies
 
 To install the dependencies for this bot, just run `npm install` at the root of your cloned repository. 
 
-# Start the Bot
+## Start the Bot
 
 Now you can start the bot! There are two ways to do this:
 
